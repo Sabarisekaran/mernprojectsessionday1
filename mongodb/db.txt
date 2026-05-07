@@ -1,0 +1,104 @@
+db["23053"].insertone is not a function
+db["23053"].insertOne([{name:"sabari",age:"20",dept:"AI&DS"}])
+
+'0': {
+    name: 'sabari',
+    age: '20',
+    dept: 'AI&DS'
+  },
+  _id: ObjectId('69fc615d7dfe8a621d024656')
+
+db["23053"].insertMany([{name:"sanjay",age:"19",dept:"iT"},{name:"loki",age:"19",dept:"cse"},{name:"Anas",age:"20",dept:"AI&DS"}])
+{
+  '0': {
+    name: 'sabari',
+    age: '20',
+    dept: 'AI&DS'
+  },
+  _id: ObjectId('69fc615d7dfe8a621d024656')
+}
+
+{
+  acknowledged: true,
+  insertedIds: {
+    '0': ObjectId('69fc621f7dfe8a621d024657'),
+    '1': ObjectId('69fc621f7dfe8a621d024658'),
+    '2': ObjectId('69fc621f7dfe8a621d024659')
+  }
+}
+
+{
+  _id: ObjectId('69fc621f7dfe8a621d024657'),
+  name: 'sanjay',
+  age: '19',
+  dept: 'iT'
+}
+
+db["23053"].updateMany(
+  {},
+  {$set:{college:"Nandha"}}
+)
+
+
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 6,
+  modifiedCount: 6,
+  upsertedCount: 0
+}
+
+{
+  '0': {
+    name: 'sabari',
+    age: '20',
+    dept: 'AI&DS'
+  },
+  _id: ObjectId('69fc615d7dfe8a621d024656'),
+  college: 'Nandha'
+}
+
+{
+  '0': {
+    name: 'sabari',
+    age: '20',
+    dept: 'AI&DS'
+  },
+  _id: ObjectId('69fc615d7dfe8a621d024656'),
+  college: 'Nandha'
+}
+
+db["23053"].updateOne({name:"sanjay"},{$set:{bf:"srileela"}})
+
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 1,
+  modifiedCount: 1,
+  upsertedCount: 0
+}
+
+db["23053"].findOne({name:"sanjay"})
+
+{
+  _id: ObjectId('69fc621f7dfe8a621d024657'),
+  name: 'sanjay',
+  age: '21',
+  dept: 'iT',
+  college: 'Nandha',
+  bf: 'srileela'
+}
+db["23053"].deleteOne({name:"loki"})
+
+{
+  acknowledged: true,
+  deletedCount: 1
+}
+db["23053"].find()
+{
+  _id: ObjectId('69fc621f7dfe8a621d024657'),
+  name: 'sanjay',
+  age: '21',
+  dept: 'iT',
+  college: 'Nandha',
+  bf: 'srileela'
+}
